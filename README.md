@@ -1,6 +1,6 @@
 # 💫 About Me:
 🔭 I’m currently working on
-Developing a deep learning based road accident detection system using deep learning models (CNN + LSTM) trained on CCD / CADP traffic video data, with emphasis on frame-level preprocessing, temporal sequence learning, and model evaluation in realistic conditions.
+AI/ML projects focused on machine learning, deep learning, computer vision, and intelligent systems, leveraging image processing and video analytics to solve real-world problems.
 
 🌱 I’m currently learning
 Strong foundations in Machine Learning, Deep Learning, and Artificial Intelligence, with hands-on experience in core algorithms and deep learning architectures (CNNs, LSTMs), applying these skills through real-world, problem-driven projects.
