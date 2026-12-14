@@ -1,18 +1,15 @@
 # 💫 About Me:
-🔭 I’m currently working on
-AI/ML projects focused on machine learning, deep learning, computer vision, and intelligent systems, leveraging image processing and video analytics to solve real-world problems.
+🔭 **Currently Working On:** Building AI-powered applications, machine learning solutions, and intelligent systems with a focus on practical problem-solving.
 
-🌱 I’m currently learning
-Strong foundations in Machine Learning, Deep Learning, and Artificial Intelligence, with hands-on experience in core algorithms and deep learning architectures (CNNs, LSTMs), applying these skills through real-world, problem-driven projects.
+🌱 **Currently Learning:** Exploring Artificial Intelligence, Machine Learning, Deep Learning, LLMs, RAG systems, and scalable backend development.
 
-👯 I’m looking to collaborate on
-Hands-on Machine Learning, Deep Learning, and AI projects that tackle practical, real-world challenges, particularly in computer vision and intelligent systems.
+👯 **Looking to Collaborate On:** AI/ML, Generative AI, Computer Vision, and full-stack projects that solve real-world problems.
 
-🤔 I’m looking for help with
-Enhancing model performance, managing video-based datasets, streamlining training pipelines, , and deploying ML/DL models into practical applications.
+🤔 **Looking for Help With:** Improving model performance, optimizing AI pipelines, building efficient RAG systems, and deploying scalable applications.
 
-💬 Ask me about
-Python, Machine Learning & Deep Learning basics, CNNs, LSTMs, video preprocessing, accident detection systems, and end-to-end ML project workflows.
+💬 **Ask Me About:** C++, Python, DSA, Machine Learning, Deep Learning, CNNs, LSTMs, NLP, LLMs, RAG, FastAPI, and Computer Vision.
+
+⚡ **Fun Fact:** I enjoy solving challenging problems, exploring new technologies, and turning ideas into working projects.
 
 
 ## 🌐 Socials:
